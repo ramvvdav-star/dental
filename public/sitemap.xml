@@ -8,4 +8,42 @@
   <url><loc>/resources</loc><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>/gallery</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>/contact</loc><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>/treatments/single-tooth-dental-implants</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/multiple-dental-implants</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/full-mouth-dental-implants</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/all-on-4-dental-implants</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/wisdom-tooth-extraction</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/surgical-tooth-extraction</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/oral-and-maxillofacial-surgery</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/cleft-lip-and-palate-procedures</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/root-canal-treatment</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/dental-fillings</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/dental-crowns</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/dental-bridges</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/complete-and-partial-dentures</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/gum-disease-treatment</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/routine-dental-checkups</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/smile-makeovers</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/dental-veneers</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/professional-teeth-whitening</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/cosmetic-restorations</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/smile-design-consultation</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/traditional-braces</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/clear-aligners</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/teeth-alignment-consultation</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/oral-cancer-screening</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>/treatments/oral-submucous-fibrosis-management</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/oral-lesion-evaluation</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/botox-treatments</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/treatments/dermal-fillers</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/treatments/childrens-dental-checkups</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/pediatric-dental-treatments</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/treatments/preventive-dental-care</loc><changefreq>monthly</changefreq><priority>0.75</priority></url>
+  <url><loc>/resources/how-do-dental-implants-work</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/when-should-you-consider-wisdom-tooth-removal</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/root-canal-treatment-what-patients-should-know</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/how-to-maintain-healthy-gums</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/what-is-a-smile-makeover</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/why-regular-dental-checkups-matter</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>/resources/dental-care-tips-for-children</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

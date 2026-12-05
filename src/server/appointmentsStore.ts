@@ -1,5 +1,6 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import {
   APPOINTMENT_STATUSES,
@@ -7,7 +8,9 @@ import {
   type AppointmentStatus,
 } from './clinicConstants.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'floss-dental-data')
+  : path.resolve(process.cwd(), 'data');
 const APPOINTMENTS_FILE = path.join(DATA_DIR, 'appointments.json');
 const ADMIN_CREDENTIAL_FILE = path.join(DATA_DIR, 'admin.json');
 
@@ -235,7 +238,6 @@ export async function claimInitialAdminPasscode(passcode: string): Promise<boole
   };
 
   try {
-    // Atomic exclusive create prevents concurrent first-run setup race
     await fs.writeFile(ADMIN_CREDENTIAL_FILE, JSON.stringify(payload, null, 2), {
       encoding: 'utf8',
       flag: 'wx',
