@@ -1,0 +1,6 @@
+{
+  "name": "FLOSS Dental Janakpuri",
+  "description": "Specialist dental implants, oral & maxillofacial surgery, cosmetic dentistry, and comprehensive dental care led by Dr. Sandiip S Aroraa in Janakpuri, New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
